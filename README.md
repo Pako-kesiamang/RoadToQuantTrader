@@ -19,12 +19,12 @@ Welcome to my repository, where I document my journey into **quantitative tradin
 
 ## Topics Covered
 
-- 📈 Time Series Analysis  
-- 🧮 Statistical Arbitrage  
-- 💹 Backtesting Frameworks  
-- 🗂️ Portfolio Optimization  
-- 🤖 Machine Learning in Finance  
-- 💻 Tools: Python, MATLAB, NumPy, Pandas, scikit-learn, yFinance, Backtrader
+- Time Series Analysis  
+- Statistical Arbitrage  
+- Backtesting Frameworks  
+- Portfolio Optimization  
+-  Machine Learning in Finance  
+- Tools: Python, MATLAB, NumPy, Pandas, scikit-learn, yFinance, Backtrader
 
 ---
 
