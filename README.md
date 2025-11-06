@@ -6,12 +6,12 @@ In this project, I compare three forecasting approaches — **ARIMA**, **Prophet
 
 ---
 
-## 🧠 Objective
+##  Objective
 To assess how well different forecasting models capture Bitcoin’s price dynamics and whether these forecasts can be translated into profitable, risk-adjusted trading strategies.
 
 ---
 
-## ⚙️ Methodology
+## Methodology
 
 1. **Data Source:**  
    Historical daily closing prices for Bitcoin (BTC-USD) from 2017–2024.
@@ -35,7 +35,7 @@ To assess how well different forecasting models capture Bitcoin’s price dynami
 
 ---
 
-## 📊 Model Performance Comparison
+## Model Performance Comparison
 
 | Model   | MAE      | RMSE     | Directional Accuracy | Cumulative Return | Sharpe Ratio |
 |----------|-----------|----------|----------------------|------------------|--------------|
@@ -43,20 +43,12 @@ To assess how well different forecasting models capture Bitcoin’s price dynami
 | Prophet  | 3459.92   | 3548.87  | 0.00                 | 0.0000           | — |
 | XGBoost  | **555.63**| **612.37**| **1.00**             | **0.0245**       | **19.23** |
 
-### 📈 Interpretation
+### Interpretation
 - The **XGBoost model** achieved the lowest error (MAE/RMSE) and perfect directional accuracy.  
 - **ARIMA** captured general trends but lagged during volatility shifts.  
 - **Prophet** underperformed due to Bitcoin’s non-seasonal, high-volatility structure.  
 - The high Sharpe ratio for XGBoost indicates stronger risk-adjusted performance under this backtest.  
 - Machine learning approaches can adapt better to **non-linear, noisy financial time series** like cryptocurrencies.
-
----
-
-## 📉 Visualization
-
-Below: Actual vs. Predicted Bitcoin Prices (XGBoost Model)
-
-![BTC Forecast](plots/btc_predictions.png)
 
 ---
 
@@ -69,7 +61,7 @@ Below: Actual vs. Predicted Bitcoin Prices (XGBoost Model)
 
 ---
 
-## 🧮 Tools & Libraries
+## Tools & Libraries
 
 - **Languages:** Python  
 - **Libraries:** pandas, NumPy, matplotlib, scikit-learn, xgboost, yfinance, statsmodels, fbprophet  
@@ -77,7 +69,7 @@ Below: Actual vs. Predicted Bitcoin Prices (XGBoost Model)
 
 ---
 
-## 📚 Next Steps
+##  Next Steps
 
 - Add feature engineering (RSI, MACD, volatility features)  
 - Hyperparameter optimization for XGBoost  
